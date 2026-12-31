@@ -4,10 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## [1.0.0] - 2027-01-01
 
-### 1. Changed
+The first stable release. The inputs and outputs are the same as in 0.1.1, and breaking changes come with a new major version only.
 
+### 1. Added
+
+- The floating tag `v1` always points at the latest 1.x release.
+
+### 2. Changed
+
+- Bumped the pinned [`spreen-pr`](https://github.com/hayat01sh1da/spreen-pr) version 0.1.2 -> 1.0.0.
+- `README.md` links to the repository of the package and uses `@v1` in the examples.
 - Renamed the GitHub Actions workflows to the job-first naming convention: files `<ecosystem>--<job>.yml` -> `<job>--<ecosystem>.yml` (e.g. `ci--action.yml`) and workflow names `<Ecosystem> - <Job>` -> `<Job> - <Ecosystem>` (e.g. `CI - Action`), with the README status badges updated to match.
 - The daily workflow runs [`runtime-and-dependency-bump-action`](https://github.com/hayat01sh1da/runtime-and-dependency-bump-action) instead of the shell scripts under `.github/scripts/`, which are removed.
 
