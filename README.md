@@ -1,6 +1,7 @@
 # PR Title from Branch
 
 [![CI - Action](https://github.com/hayat01sh1da/pr-title-from-branch-action/workflows/CI%20-%20Action/badge.svg)](https://github.com/hayat01sh1da/pr-title-from-branch-action/actions/workflows/ci--action.yml)
+[![Daily README Update](https://github.com/hayat01sh1da/pr-title-from-branch-action/workflows/Daily%20README%20Update/badge.svg)](https://github.com/hayat01sh1da/pr-title-from-branch-action/actions?query=workflow%3A%22Daily%20README%20Update%22)
 [![Daily Runtime Update - Action](https://github.com/hayat01sh1da/pr-title-from-branch-action/workflows/Daily%20Runtime%20Update%20-%20Action/badge.svg)](https://github.com/hayat01sh1da/pr-title-from-branch-action/actions?query=workflow%3A%22Daily%20Runtime%20Update%20-%20Action%22)
 
 Set a pull request's title and labels derived from the topic branch name: open a PR from `{user}/{issue}/{category}/{summary}` and the title becomes `[category] Summary In Title Case`, with `{category}` (and `Hotfix`) available as labels.  
