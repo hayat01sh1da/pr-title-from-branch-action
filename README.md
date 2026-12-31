@@ -5,7 +5,8 @@
 [![Daily Runtime Update - Action](https://github.com/hayat01sh1da/pr-title-from-branch-action/workflows/Daily%20Runtime%20Update%20-%20Action/badge.svg)](https://github.com/hayat01sh1da/pr-title-from-branch-action/actions?query=workflow%3A%22Daily%20Runtime%20Update%20-%20Action%22)
 
 Set a pull request's title and labels derived from the topic branch name: open a PR from `{user}/{issue}/{category}/{summary}` and the title becomes `[category] Summary In Title Case`, with `{category}` (and `Hotfix`) available as labels.  
-This action is a thin adapter over the [`spreen-pr`](https://pypi.org/project/spreen-pr/) PyPI package (also published [as a RubyGem](https://rubygems.org/gems/spreen-pr)): it runs the `pr-title` CLI on the head branch and applies the result to the pull request via the API.
+This action is a thin adapter over the [`spreen-pr`](https://pypi.org/project/spreen-pr/) PyPI package (also published [as a RubyGem](https://rubygems.org/gems/spreen-pr) and [on npm](https://www.npmjs.com/package/spreen-pr)): it runs the `pr-title` CLI on the head branch and applies the result to the pull request via the API.  
+Its source code is in the repository [hayat01sh1da/spreen-pr](https://github.com/hayat01sh1da/spreen-pr).
 
 ## 1. Usage
 
@@ -24,7 +25,7 @@ jobs:
     timeout-minutes: 5
     runs-on: ubuntu-latest
     steps:
-      - uses: hayat01sh1da/pr-title-from-branch-action@v0.1.1
+      - uses: hayat01sh1da/pr-title-from-branch-action@v1
 ```
 
 To also apply the labels (creating missing ones in the repository):
@@ -35,7 +36,7 @@ permissions:
   issues: write # required by create-label
 
 # ...
-      - uses: hayat01sh1da/pr-title-from-branch-action@v0.1.1
+      - uses: hayat01sh1da/pr-title-from-branch-action@v1
         with:
           apply-label: 'true'
           create-label: 'true'
@@ -76,7 +77,7 @@ Branches that do not match the shape fail the step with a clear error instead of
 
 ## 5. Versioning
 
-- Pin the exact tag (`@v0.1.1`) or a commit SHA for now; a floating major (`@v1`) arrives with `v1.0.0` after validation on a real pull request, and from then on pinning `@v1` receives fixes automatically.
+- `@v1` receives fixes and new features automatically; breaking changes come with a new major version. For a fixed version, pin the exact tag (`@v1.0.0`) or a commit SHA.
 - Each action release pins an exact `spreen-pr` package version internally, so existing tags keep their behaviour; package upgrades arrive via new action releases.
 
 ## 6. Development
